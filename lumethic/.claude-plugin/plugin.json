@@ -20,5 +20,7 @@
     "content credentials",
     "RAW",
     "provenance"
-  ]
+  ],
+  "icon": "./icon.png",
+  "privacyPolicyUrl": "https://www.lumethic.com/en/privacy-policy"
 }
