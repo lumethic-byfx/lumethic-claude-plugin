@@ -1,7 +1,7 @@
 {
   "name": "lumethic",
   "displayName": "Lumethic",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Request and verify photos you can rely on. Ask a claimant, a seller or a photographer for an authentic photo through a link, and check whether an image is a genuine camera capture, not AI-generated or edited.",
   "author": { "name": "By FX GmbH", "url": "https://www.lumethic.com" },
   "license": "MIT",
