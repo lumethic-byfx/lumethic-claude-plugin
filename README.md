@@ -11,21 +11,15 @@
 
 Claude asks before it closes a request, makes anything public or removes anything. Lumethic checks that a photo is an unmodified camera capture. It does not check that the photo shows what was asked for: that judgement stays with you.
 
-## Install
+## Add it
 
-**Claude on the web or the desktop app.** Plugins > Add > Add marketplace, and enter `lumethic-byfx/lumethic-claude-plugin`.
-
-**Claude Code.**
-
-```
-/plugin install lumethic --marketplace lumethic-byfx/lumethic-claude-plugin
-```
+Add the plugin from Claude's directory. To use it from this repository, add the repository as a marketplace in Claude's plugin settings (in Claude Code, in the plugin menu) and choose Lumethic.
 
 The first time Claude uses Lumethic, a Lumethic sign-in screen opens. Enter your email and the six-digit code Lumethic sends, and choose what Claude may do. A new address gets an account on first sign-in.
 
 ## Data
 
-The plugin connects to Lumethic at `api.lumethic.com` and stores nothing itself. The photos you ask Claude to verify are sent to Lumethic for analysis. A report becomes visible to others only when you ask for it to be shared or published. See the [privacy policy](https://www.lumethic.com/en/privacy-policy) and the [terms](https://www.lumethic.com/en/terms-and-conditions).
+The plugin connects to the Lumethic service and stores nothing itself. The photos you ask Claude to verify are sent to Lumethic for analysis. A report becomes visible to others only when you ask for it to be shared or published. See the [privacy policy](https://www.lumethic.com/en/privacy-policy) and the [terms](https://www.lumethic.com/en/terms-and-conditions).
 
 ## What is in this repository
 

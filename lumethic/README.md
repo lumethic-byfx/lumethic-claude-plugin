@@ -16,18 +16,12 @@ The skills in this plugin tell Claude which of these fits, how to wait for the a
 
 ## Data
 
-The plugin connects to Lumethic at api.lumethic.com and stores nothing itself. The photos you ask Claude to verify are sent to Lumethic for analysis. Photos sent in through a request link go from the sender to Lumethic directly. The person who opens a request link sees the name of your Lumethic account and what you asked for. A record becomes visible to others only when you ask for it to be shared or published, or when a request is set to show each sender their own result.
+The plugin connects to the Lumethic service and stores nothing itself. The photos you ask Claude to verify are sent to Lumethic for analysis. Photos sent in through a request link go from the sender to Lumethic directly. The person who opens a request link sees the name of your Lumethic account and what you asked for. A record becomes visible to others only when you ask for it to be shared or published, or when a request is set to show each sender their own result.
 
 ## Connect
 
 The first connection opens a Lumethic sign-in screen. Enter your email and the six-digit code Lumethic sends, and choose what Claude may do. A new address gets an account on first sign-in.
 
-## Install
+## Add it
 
-In Claude on the web or the desktop app, add the plugin from the directory, or add this repository as a marketplace: Plugins > Add > Add marketplace, `lumethic-byfx/lumethic-claude-plugin`.
-
-In Claude Code:
-
-```
-/plugin install lumethic --marketplace lumethic-byfx/lumethic-claude-plugin
-```
+Add the plugin from Claude's directory. To use it from this repository, add the repository as a marketplace in Claude's plugin settings and choose Lumethic.
