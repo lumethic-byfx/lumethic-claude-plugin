@@ -3,14 +3,22 @@
   "displayName": "Lumethic",
   "version": "1.1.0",
   "description": "Request and verify photos you can rely on. Ask a claimant, a seller or a photographer for an authentic photo through a link, and check whether an image is a genuine camera capture, not AI-generated or edited.",
-  "author": { "name": "By FX GmbH", "url": "https://www.lumethic.com" },
+  "author": {
+    "name": "By FX GmbH",
+    "url": "https://www.lumethic.com"
+  },
   "license": "MIT",
   "homepage": "https://www.lumethic.com/en/mcp",
   "repository": "https://github.com/lumethic-byfx/lumethic-claude-plugin",
-  "keywords": ["photo verification", "photo request", "insurance claims", "photo evidence", "authenticity", "C2PA", "content credentials", "RAW", "provenance"],
-  "icon": "./icon.png",
-  "documentationUrl": "https://www.lumethic.com/en/mcp",
-  "supportUrl": "https://www.lumethic.com",
-  "privacyPolicyUrl": "https://www.lumethic.com/en/privacy-policy",
-  "termsOfServiceUrl": "https://www.lumethic.com/en/terms-and-conditions"
+  "keywords": [
+    "photo verification",
+    "photo request",
+    "insurance claims",
+    "photo evidence",
+    "authenticity",
+    "C2PA",
+    "content credentials",
+    "RAW",
+    "provenance"
+  ]
 }
