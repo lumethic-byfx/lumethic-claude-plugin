@@ -51,7 +51,7 @@ To pass a result on, an upload's `share_url` is its record page when it is share
 ## When a call is refused
 
 - **A permission is missing** (the error names `requests:write`): the connection to Lumethic was made before photo requests existed. Ask the user to disconnect Lumethic and connect it again, and to allow photo requests on the sign-in screen.
-- **An account name is required:** the request page shows the name of the account, and it has none yet. The user sets it on the profile page of their Lumethic account. Then try again.
+- **An account name is required:** the request page shows the person the name of the account, and an account made through this sign-in is named after its email address. Ask the user which name the other person should see (their own name or their organisation's) and do not make one up from the email address. Then call `set_account_name` with it and try the request again. The name cannot be an email address.
 - **`max_submissions` is above the account's ceiling:** the error names the ceiling. State it as a fact and ask how to go on: one request within the ceiling, or two requests. Do not split the request or try other numbers without asking, because the user would then have two links to send.
 
 A limit is a fact about the account. If the user asks where to see or manage the account, point them to their Lumethic account at www.lumethic.com. Give the number and what fits within it. Do not name the account's plan, even though `get_account_usage` returns it, do not quote prices, and do not suggest an upgrade or a larger allowance.
