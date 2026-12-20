@@ -1,14 +1,15 @@
 # Lumethic for Claude
 
-[Lumethic](https://www.lumethic.com) checks whether a photo is a real, unmodified camera capture. This repository holds the Lumethic plugin for Claude: skills that tell Claude how to run a check and what to do with the result, and the reference to Lumethic's connector.
+[Lumethic](https://www.lumethic.com) checks whether a photo is a real, unmodified camera capture. This repository holds the Lumethic plugin for Claude: four skills that tell Claude how to request photos from other people, check what it receives, verify your own photos and share the result, and the reference to Lumethic's connector.
 
 ## What you can ask Claude
 
-- **Is this photo genuine?** Attach the camera RAW file and the JPEG export of the same shot. Lumethic compares the two with independent forensic checks and returns a verdict with per-check findings.
-- **Does this image carry Content Credentials?** Attach a single JPEG or PNG. Lumethic reads its C2PA Content Credentials and runs advisory screens. No RAW file is needed.
-- **Send the result to someone.** Ask for a link to the report for an editor, a jury or a client, tag and annotate a verification, or add a verified photo to your public portfolio page.
+- **Get a photo you can rely on from someone else.** Tell Claude what you need and from whom: damage photos from a claimant, the original from a seller or a photographer, the state of a flat at hand-over. Claude creates a request link with instructions. The other person needs no Lumethic account: they take a new photo with the Lumethic Capture app on an iPhone, or upload the camera's RAW file and the JPEG in a browser. You ask Claude what came in and get each photo's result in Lumethic's words.
+- **Is this picture someone sent me real?** Attach the image. Lumethic reads its Content Credentials (C2PA) and runs advisory forensic screens. It tells you what it could and could not establish, and offers to ask the sender for the original.
+- **Is my own photo genuine?** Attach the camera RAW file and the JPEG export of the same shot. Lumethic compares the two with independent forensic checks and returns a verdict with per-check findings.
+- **Send the result to someone.** Ask for a link to the report for an editor, an adjuster or a client, file verifications under a claim or case number with tags and notes, or add a verified photo to your public portfolio page.
 
-Claude asks before it makes anything public or removes anything.
+Claude asks before it closes a request, makes anything public or removes anything. Lumethic checks that a photo is an unmodified camera capture. It does not check that the photo shows what was asked for: that judgement stays with you.
 
 ## Install
 
