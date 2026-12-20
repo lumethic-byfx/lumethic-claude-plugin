@@ -1,0 +1,17 @@
+{
+  "name": "lumethic",
+  "owner": {
+    "name": "By FX GmbH",
+    "url": "https://www.lumethic.com"
+  },
+  "metadata": {
+    "description": "Lumethic for Claude: check whether a photo is a genuine camera capture, and share the evidence."
+  },
+  "plugins": [
+    {
+      "name": "lumethic",
+      "source": "./lumethic",
+      "description": "Verify photo authenticity. Run camera-RAW forensics to prove an image is a real capture, not AI-generated or edited."
+    }
+  ]
+}

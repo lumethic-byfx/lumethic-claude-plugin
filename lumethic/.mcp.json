@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "lumethic": {
+      "type": "http",
+      "url": "https://api.lumethic.com/mcp"
+    }
+  }
+}

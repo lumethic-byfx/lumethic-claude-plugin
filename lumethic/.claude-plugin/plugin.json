@@ -1,0 +1,16 @@
+{
+  "name": "lumethic",
+  "displayName": "Lumethic",
+  "version": "1.0.0",
+  "description": "Verify photo authenticity. Run camera-RAW forensics to prove an image is a real capture, not AI-generated or edited.",
+  "author": { "name": "By FX GmbH", "url": "https://www.lumethic.com" },
+  "license": "MIT",
+  "homepage": "https://www.lumethic.com/en/mcp",
+  "repository": "https://github.com/lumethic-byfx/lumethic-claude-plugin",
+  "keywords": ["photo verification", "C2PA", "content credentials", "RAW", "authenticity", "provenance"],
+  "icon": "./icon.png",
+  "documentationUrl": "https://www.lumethic.com/en/mcp",
+  "supportUrl": "https://www.lumethic.com",
+  "privacyPolicyUrl": "https://www.lumethic.com/en/privacy-policy",
+  "termsOfServiceUrl": "https://www.lumethic.com/en/terms-and-conditions"
+}
